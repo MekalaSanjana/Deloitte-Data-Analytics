@@ -169,6 +169,10 @@ Through this job simulation, I gained practical experience in:
 
 ---
 
+[ [View My Completion Certificate](https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_6a106b1c4d281cf98fa87f0f_1784735156105_completion_certificate.pdf) ]
+
+---
+
 ## Author
 
 **Name:** Mekala Sanjana
