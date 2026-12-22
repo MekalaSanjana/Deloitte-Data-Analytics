@@ -62,6 +62,8 @@ Each factory contains nine types of machines. The telemetry data was collected o
 - Dashboard Screenshot
 - Machine Downtime Analysis
 
+![Down Time Dashboard](Task%20-%201/Dashboard.png)
+
 ---
 
 ## Task 2: Forensic Technology – Gender Pay Equality Analysis
@@ -133,15 +135,18 @@ The Equality Score ranges from -100 to +100, where 0 represents the ideal equali
 Deloitte-Data-Analytics/
 │
 ├── README.md
+├── Deloitte_Data_Analytics_Certificate.pdf
 │
 ├── Task - 1/
-│   ├── Tableau Dashboard
-│   ├── Dashboard Screenshot
-│   └── Analysis Results
+│   ├── Telemetry_Downtime_Dashboard.twb
+│   ├── Dashboard.png
+│   ├── Downtime_By_Factory.png
+│   └── Downtime_By_Device_Type.png
 │
 └── Task - 2/
-    ├── Equality Table
-    └── Analysis Results
+    └── Equality_Table_Completed.xlsx
+
+Note: The original Forage dataset is not included. To open the Tableau workbook, use the Daikibo telemetry dataset provided in the Forage simulation.
 ```
 
 ---
