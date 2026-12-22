@@ -101,10 +101,16 @@ The Equality Score ranges from -100 to +100, where 0 represents the ideal equali
 | Equality Score | Classification |
 |---|---|
 | -10 to +10 | Fair |
-| -20 to -10 or +10 to +20 | Unfair |
-| Below -20 or above +20 | Highly Discriminative |
+| Above 10 up to 20, or below -10 down to -20 | Unfair |
+| Above +20 or below -20 | Highly Discriminative |
 
 *The higher-severity classification takes priority at the threshold values.*
+
+### Key Findings
+
+- Of the 37 factory and job-role combinations, 19 were Fair, 11 were Unfair and 7 were Highly Discriminative.
+- The Highly Discriminative cases were in Daikibo Factory Meiyo (C-Level, VP and Operational Support), Daikibo Factory Seiko (Sr. Manager, Manager and Jr. Manager) and Daikibo Shenzhen (Sr. Manager). Daikibo Berlin had none.
+- The lowest score was -26 (VP at Daikibo Factory Meiyo). Every Unfair and Highly Discriminative score in the table is negative.
 
 ### Tools & Technologies
 
