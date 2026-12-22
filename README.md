@@ -43,10 +43,12 @@ Each factory contains nine types of machines. The telemetry data was collected o
 - Developed an interactive Tableau dashboard.
 - Connected the charts using dashboard filter actions to explore machine downtime by factory.
 
-### Business Questions
+### Key Findings
 
-1. Which factory experienced the highest machine downtime?
-2. Which machine types broke down most frequently in that factory?
+- The four factories recorded 1,030 unhealthy machine readings in total (20 + 110 + 480 + 420).
+- daikibo-factory-seiko had the highest downtime, with 480 unhealthy readings, followed by daikibo-shenzhen with 420, daikibo-factory-meiyo with 110 and daikibo-berlin with 20.
+- Each unhealthy reading counts as 10 minutes, so Seiko lost about 4,800 minutes (80 hours) and Shenzhen about 4,200 minutes (70 hours).
+- In Shenzhen, 390 of the 420 unhealthy readings (about 93%) came from the LaserCutter. CNC, ConveyorBelt and SpotWelder had 10 each, and the other five device types had none.
 
 ### Tools & Technologies
 
