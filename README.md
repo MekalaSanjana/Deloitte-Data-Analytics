@@ -45,10 +45,9 @@ Each factory contains nine types of machines. The telemetry data was collected o
 
 ### Key Findings
 
-- The four factories recorded 1,030 unhealthy machine readings in total (20 + 110 + 480 + 420).
-- daikibo-factory-seiko had the highest downtime, with 480 unhealthy readings, followed by daikibo-shenzhen with 420, daikibo-factory-meiyo with 110 and daikibo-berlin with 20.
-- Each unhealthy reading counts as 10 minutes, so Seiko lost about 4,800 minutes (80 hours) and Shenzhen about 4,200 minutes (70 hours).
-- In Shenzhen, 390 of the 420 unhealthy readings (about 93%) came from the LaserCutter. CNC, ConveyorBelt and SpotWelder had 10 each, and the other five device types had none.
+- The four factories recorded 1,030 minutes of machine downtime in total (20 + 110 + 480 + 420).
+- daikibo-factory-seiko had the highest downtime at 480 minutes (8 hours), followed by daikibo-shenzhen at 420 minutes (7 hours), daikibo-factory-meiyo at 110 minutes and daikibo-berlin at 20 minutes.
+- In Shenzhen, 390 of the 420 minutes (about 93%) came from the LaserCutter. CNC, ConveyorBelt and SpotWelder had 10 minutes each, and the other five device types had none.
 
 ### Tools & Technologies
 
