@@ -42,6 +42,8 @@ Each factory contains nine types of machines. The telemetry data was collected o
 - Created another bar chart named **Down Time per Device Type**.
 - Developed an interactive Tableau dashboard.
 - Connected the charts using dashboard filter actions to explore machine downtime by factory.
+- Created a bar chart showing **unhealthy machine readings by factory**.
+- Created another bar chart showing **unhealthy machine readings by device type**.
 
 ### Key Findings
 
