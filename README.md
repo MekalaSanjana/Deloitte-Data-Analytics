@@ -38,18 +38,21 @@ Each factory contains nine types of machines. The telemetry data was collected o
 - Imported and explored the JSON telemetry dataset in Tableau.
 - Created a calculated field named `Unhealthy`.
 - Assigned a value of 10 minutes to every unhealthy machine status.
-- Created a bar chart named **Down Time per Factory**.
-- Created another bar chart named **Down Time per Device Type**.
-- Developed an interactive Tableau dashboard.
-- Connected the charts using dashboard filter actions to explore machine downtime by factory.
 - Created a bar chart showing **unhealthy machine readings by factory**.
 - Created another bar chart showing **unhealthy machine readings by device type**.
+- Developed an interactive Tableau dashboard.
+- Connected the charts using dashboard filter actions to explore machine downtime by factory.
 
 ### Key Findings
 
 - The four factories recorded 1,030 minutes of machine downtime in total (20 + 110 + 480 + 420).
 - daikibo-factory-seiko had the highest downtime at 480 minutes (8 hours), followed by daikibo-shenzhen at 420 minutes (7 hours), daikibo-factory-meiyo at 110 minutes and daikibo-berlin at 20 minutes.
 - In Shenzhen, 390 of the 420 minutes (about 93%) came from the LaserCutter. CNC, ConveyorBelt and SpotWelder had 10 minutes each, and the other five device types had none.
+
+### Dashboard
+
+<img width="1917" height="1035" alt="Dashboard" src="https://github.com/user-attachments/assets/347f60a3-86ee-4cd9-bac5-4cf3f6722d6f" />
+
 
 ### Tools & Technologies
 
@@ -64,8 +67,6 @@ Each factory contains nine types of machines. The telemetry data was collected o
 - Tableau Dashboard
 - Dashboard Screenshot
 - Machine Downtime Analysis
-
-![Down Time Dashboard](Task%20-%201/Dashboard.png)
 
 ---
 
@@ -177,7 +178,7 @@ Through this job simulation, I gained practical experience in:
 
 ---
 
-[ [View My Completion Certificate](https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_6a106b1c4d281cf98fa87f0f_1784735156105_completion_certificate.pdf) ]
+ [View My Completion Certificate](https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_6a106b1c4d281cf98fa87f0f_1784735156105_completion_certificate.pdf)
 
 ---
 
@@ -198,12 +199,10 @@ Through this job simulation, I gained practical experience in:
 
 ---
 
-*Aspiring Data Analyst passionate about transforming data into meaningful business insights.*
-
-This repository represents my practical learning experience and work completed during the Deloitte Australia Data Analytics Job Simulation.
+Entry-Level Data Analyst | B.Tech CSE (AI & ML) 2026. This repository contains my work from the Deloitte Australia Data Analytics Job Simulation on Forage.
 
 **Note:** Original Forage simulation datasets and restricted materials are not included in this public repository. Please refer to the respective task folders for permitted project deliverables.
 
 ---
 
-⭐ Thank you for visiting my repository!
+
